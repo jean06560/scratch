@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Scratch
+Comment=Quiet tabbed scratchpad
+Exec=scratch %F
+Icon=scratch
+Terminal=false
+Categories=Utility;TextEditor;
+MimeType=text/plain;
+StartupWMClass=scratch
